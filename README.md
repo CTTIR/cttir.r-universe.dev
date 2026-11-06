@@ -53,6 +53,10 @@ The first two commands are offline and run in CI. The opt-in upstream check
 reads public GitHub metadata, resolves each selected reference to a commit and
 checks its DESCRIPTION identity; it does not install, build or publish packages.
 GitHub rate limits or unavailable metadata cause a failed check, never a pass.
+Transient HTTP 500/502/503/504 responses and interrupted connections receive at
+most three attempts, with one- and two-second delays. Permission, not-found,
+rate-limit and malformed-metadata failures remain terminal. Error messages report
+HTTP status or connection failure without credentials or response contents.
 The discovery check reads the public organization catalogue, follows pagination,
 and identifies packages at repository roots and `packages/*`. It reports missing
 entries without rewriting the registry. Other package locations must be reviewed
@@ -119,8 +123,9 @@ copyediting, prose refinement, Markdown/LaTeX formatting, boilerplate scaffoldin
 [Chat AI](https://kisski.gwdg.de/leistungen/2-02-llm-service/), the KISSKI
 (GWDG) service, and self-hosted **Mistral Small (24B, Apache-2.0)** served through
 a local **vLLM architecture** on an Ubuntu Linux workstation with Intel
-processors and NVIDIA GPUs. The self-hosted model ran locally, with no data sent
-to third parties.
+processors and NVIDIA GPUs. Self-hosted use also includes models that were
+further trained (fine-tuned) or weight-edited in-house for specific tasks.
+All self-hosted models ran locally, with no data sent to third parties.
 
 All scientific claims, methodological choices, analyses, interpretations and
 conclusions remain the authors' own. Where applicable, LLM-generated material
