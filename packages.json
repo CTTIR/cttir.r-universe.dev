@@ -74,6 +74,14 @@
     "url": "https://github.com/CTTIR/hyperspectR"
   },
   {
+    "package": "infercalcR",
+    "url": "https://github.com/CTTIR/infercalcR"
+  },
+  {
+    "package": "infereportR",
+    "url": "https://github.com/CTTIR/infereportR"
+  },
+  {
     "package": "inferguidR",
     "url": "https://github.com/CTTIR/inferguidR"
   },
@@ -152,9 +160,5 @@
   {
     "package": "tivis.r",
     "url": "https://github.com/CTTIR/tivis.r"
-  },
-  {
-    "package": "zhncommandR",
-    "url": "https://github.com/CTTIR/zhncommandR"
   }
 ]
