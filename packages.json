@@ -126,6 +126,10 @@
     "url": "https://github.com/CTTIR/researchR"
   },
   {
+    "package": "reviewStudioR",
+    "url": "https://github.com/CTTIR/reviewStudioR"
+  },
+  {
     "package": "sandtablR",
     "url": "https://github.com/CTTIR/sandtablR"
   },
