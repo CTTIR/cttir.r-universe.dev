@@ -33,11 +33,6 @@
     "subdir": "packages/delphyr"
   },
   {
-    "package": "delphyrApp",
-    "url": "https://github.com/CTTIR/delphyR",
-    "subdir": "packages/delphyrApp"
-  },
-  {
     "package": "dynasimR",
     "url": "https://github.com/CTTIR/dynasimR"
   },
