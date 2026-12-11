@@ -149,6 +149,10 @@
     "url": "https://github.com/CTTIR/songR"
   },
   {
+    "package": "sonographR",
+    "url": "https://github.com/CTTIR/sonographR"
+  },
+  {
     "package": "sorenR",
     "url": "https://github.com/CTTIR/sorenR"
   },
