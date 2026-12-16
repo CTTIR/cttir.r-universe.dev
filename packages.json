@@ -69,6 +69,10 @@
     "url": "https://github.com/CTTIR/hyperspectR"
   },
   {
+    "package": "hypervideoR",
+    "url": "https://github.com/CTTIR/hypervideoR"
+  },
+  {
     "package": "infercalcR",
     "url": "https://github.com/CTTIR/infercalcR"
   },
