@@ -33,8 +33,12 @@
     "subdir": "packages/delphyr"
   },
   {
-    "package": "dynasimR",
-    "url": "https://github.com/CTTIR/dynasimR"
+    "package": "fracimagR",
+    "url": "https://github.com/CTTIR/fracimagR"
+  },
+  {
+    "package": "gaitR",
+    "url": "https://github.com/CTTIR/gaitR"
   },
   {
     "package": "gatekeepR",
@@ -67,6 +71,10 @@
   {
     "package": "hyperspectR",
     "url": "https://github.com/CTTIR/hyperspectR"
+  },
+  {
+    "package": "hypervideoR",
+    "url": "https://github.com/CTTIR/hypervideoR"
   },
   {
     "package": "infercalcR",
@@ -117,16 +125,8 @@
     "url": "https://github.com/CTTIR/reflowR"
   },
   {
-    "package": "researchR",
-    "url": "https://github.com/CTTIR/researchR"
-  },
-  {
     "package": "revstudR",
     "url": "https://github.com/CTTIR/revstudR"
-  },
-  {
-    "package": "sandtablR",
-    "url": "https://github.com/CTTIR/sandtablR"
   },
   {
     "package": "scimagR",
@@ -141,10 +141,6 @@
     "url": "https://github.com/CTTIR/segmantR"
   },
   {
-    "package": "shieldR",
-    "url": "https://github.com/CTTIR/shieldR"
-  },
-  {
     "package": "songR",
     "url": "https://github.com/CTTIR/songR"
   },
@@ -157,11 +153,23 @@
     "url": "https://github.com/CTTIR/sorenR"
   },
   {
+    "package": "tbimagR",
+    "url": "https://github.com/CTTIR/tbimagR"
+  },
+  {
     "package": "themakR",
     "url": "https://github.com/CTTIR/themakR"
   },
   {
+    "package": "thoraximagR",
+    "url": "https://github.com/CTTIR/thoraximagR"
+  },
+  {
     "package": "tivis.r",
     "url": "https://github.com/CTTIR/tivis.r"
+  },
+  {
+    "package": "vascimagR",
+    "url": "https://github.com/CTTIR/vascimagR"
   }
 ]

@@ -2,7 +2,7 @@
 
 Package registry for the [CTTIR r-universe](https://cttir.r-universe.dev).
 
-The December 2026 inventory covers 40 packages from 40 public CTTIR
+The December 2026 inventory covers 43 packages from 43 public CTTIR
 repositories. The complete package list and source URLs are in
 [`packages.json`](packages.json). `delphyr` is built from the
 `packages/delphyr` subdirectory of the `delphyR` repository; its former
